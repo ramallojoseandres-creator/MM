@@ -11,6 +11,7 @@ import com.senal.tv.domain.model.Category
 import com.senal.tv.domain.model.Channel
 import com.senal.tv.domain.model.Resource
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.FlowCollector
 import kotlinx.coroutines.flow.flow
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -36,7 +37,7 @@ class LiveRepository @Inject constructor(
         }
     }
 
-    private suspend fun kotlinx.coroutines.flow.FlowCollector<Resource<List<Category>>>.emitCachedCategories() {
+    private suspend fun FlowCollector<Resource<List<Category>>>.emitCachedCategories() {
         val cached = cacheDao.getCategoriesOnce().map { it.toDomain() }
         if (cached.isNotEmpty()) {
             emit(Resource.Success(cached))

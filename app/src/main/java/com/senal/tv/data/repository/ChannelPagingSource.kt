@@ -3,9 +3,9 @@ package com.senal.tv.data.repository
 import androidx.paging.PagingSource
 import androidx.paging.PagingState
 import com.senal.tv.data.local.dao.CatalogCacheDao
+import com.senal.tv.data.remote.ApiService
 import com.senal.tv.data.toCacheEntity
 import com.senal.tv.data.toDomain
-import com.senal.tv.data.remote.ApiService
 import com.senal.tv.domain.model.Channel
 
 class ChannelPagingSource(

@@ -92,8 +92,6 @@ dependencies {
     implementation("androidx.media3:media3-exoplayer-hls:1.4.1")
     implementation("androidx.media3:media3-exoplayer-dash:1.4.1")
     implementation("androidx.media3:media3-ui:1.4.1")
-    implementation("androidx.media3:media3-session:1.4.1")
-    implementation("androidx.media3:media3-datasource-okhttp:1.4.1")
 
     // Networking
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
@@ -106,24 +104,19 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
 
     // Paging
-    implementation("androidx.paging:paging-runtime-ktx:3.3.2")
+    implementation("androidx.paging:paging-runtime:3.3.2")
     implementation("androidx.paging:paging-compose:3.3.2")
 
     // Room
     implementation("androidx.room:room-runtime:2.6.1")
     implementation("androidx.room:room-ktx:2.6.1")
-    implementation("androidx.room:room-paging:2.6.1")
     ksp("androidx.room:room-compiler:2.6.1")
 
-    // DataStore (JWT + preferences)
-    implementation("androidx.datastore:datastore-preferences:1.1.1")
+    // Encrypted local storage for the JWT
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
 
     // Image loading / cache
     implementation("io.coil-kt:coil-compose:2.7.0")
-
-    // Leanback (TV launcher integration helpers)
-    implementation("androidx.leanback:leanback:1.0.0")
 
     // Test
     testImplementation("junit:junit:4.13.2")

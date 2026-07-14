@@ -74,10 +74,8 @@ fun SenalNavGraph(
         composable(
             route = Routes.MOVIE_DETAIL,
             arguments = listOf(navArgument("movieId") { type = NavType.StringType }),
-        ) { backStackEntry ->
-            val movieId = backStackEntry.arguments?.getString("movieId").orEmpty()
+        ) {
             MovieDetailScreen(
-                movieId = movieId,
                 onBack = { navController.popBackStack() },
                 onPlay = { id, title -> navController.navigate(Routes.player(MediaType.MOVIE.apiValue, id, title)) },
             )
@@ -93,10 +91,8 @@ fun SenalNavGraph(
         composable(
             route = Routes.SERIES_DETAIL,
             arguments = listOf(navArgument("seriesId") { type = NavType.StringType }),
-        ) { backStackEntry ->
-            val seriesId = backStackEntry.arguments?.getString("seriesId").orEmpty()
+        ) {
             SeriesDetailScreen(
-                seriesId = seriesId,
                 onBack = { navController.popBackStack() },
                 onPlayEpisode = { id, title ->
                     navController.navigate(Routes.player(MediaType.EPISODE.apiValue, id, title))
