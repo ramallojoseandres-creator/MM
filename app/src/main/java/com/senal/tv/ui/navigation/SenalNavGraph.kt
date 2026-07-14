@@ -147,16 +147,8 @@ fun SenalNavGraph(
                     defaultValue = ""
                 },
             ),
-        ) { backStackEntry ->
-            val mediaType = MediaType.fromApiValue(backStackEntry.arguments?.getString("mediaType").orEmpty())
-            val mediaId = backStackEntry.arguments?.getString("mediaId").orEmpty()
-            val title = backStackEntry.arguments?.getString("title").orEmpty()
-            PlayerScreen(
-                mediaType = mediaType,
-                mediaId = mediaId,
-                title = title,
-                onBack = { navController.popBackStack() },
-            )
+        ) {
+            PlayerScreen(onBack = { navController.popBackStack() })
         }
     }
 }

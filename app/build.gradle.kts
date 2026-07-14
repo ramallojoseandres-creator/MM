@@ -72,7 +72,7 @@ dependencies {
     implementation("androidx.compose.runtime:runtime")
     // Plain Material3 is used only for text-input fields (login) — tv-material has no TextField.
     implementation("androidx.compose.material3:material3")
-    implementation("androidx.compose.material:material-icons-core")
+    implementation("androidx.compose.material:material-icons-extended")
     debugImplementation("androidx.compose.ui:ui-tooling")
 
     // Compose for TV
